@@ -27,12 +27,17 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', service: 'CareLens AI API', timestamp: new Date().toISOString() });
 });
 
-// Start server
-app.listen(PORT, () => {
-  console.log(`🏥 CareLens AI Server running on http://localhost:${PORT}`);
-  console.log(`📊 API endpoints:`);
-  console.log(`   POST /api/triage    - AI triage analysis`);
-  console.log(`   GET  /api/history   - Patient history`);
-  console.log(`   POST /api/emergency - Emergency alerts`);
-  console.log(`   POST /api/chat      - AI healthcare assistant`);
-});
+// Start server (only if not in Vercel serverless environment)
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`🏥 CareLens AI Server running on http://localhost:${PORT}`);
+    console.log(`📊 API endpoints:`);
+    console.log(`   POST /api/triage    - AI triage analysis`);
+    console.log(`   GET  /api/history   - Patient history`);
+    console.log(`   POST /api/emergency - Emergency alerts`);
+    console.log(`   POST /api/chat      - AI healthcare assistant`);
+  });
+}
+
+// Export the app for Vercel Serverless Functions
+module.exports = app;
