@@ -1,0 +1,202 @@
+[
+  {
+    "vitals": {
+      "age": 18,
+      "heart_rate": 230,
+      "systolic_blood_pressure": 120,
+      "body_temperature": 35,
+      "pain_level": 5,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 69,
+    "triage_level": "HIGH",
+    "urgency_category": "Urgent Care Needed — Seek medical attention within 1-2 hours",
+    "recommendations": [
+      "Active warming measures and core temperature monitoring advised.",
+      "12-lead ECG and toxicology screen recommended."
+    ],
+    "insights": [
+      "Body temperature below 35.5°C indicates possible hypothermia.",
+      "Unusually high heart rate for a young adult may indicate panic, arrhythmia, or substance reaction."
+    ],
+    "_id": "0414818c-80c8-4725-9581-62ff514adfec",
+    "timestamp": "2026-04-10T05:02:12.344Z"
+  },
+  {
+    "vitals": {
+      "age": 21,
+      "heart_rate": 210,
+      "systolic_blood_pressure": 120,
+      "body_temperature": 39,
+      "pain_level": 1,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 45,
+    "triage_level": "MEDIUM",
+    "urgency_category": "Needs Monitoring — Schedule medical consultation soon",
+    "recommendations": [
+      "12-lead ECG and toxicology screen recommended."
+    ],
+    "insights": [
+      "Unusually high heart rate for a young adult may indicate panic, arrhythmia, or substance reaction."
+    ],
+    "_id": "53615f59-542c-4069-910e-e3231a44acbd",
+    "timestamp": "2026-04-10T04:58:09.820Z"
+  },
+  {
+    "vitals": {
+      "age": 46,
+      "heart_rate": 56,
+      "systolic_blood_pressure": 46,
+      "body_temperature": 656,
+      "pain_level": 6,
+      "chronic_disease_count": 2
+    },
+    "risk_score": 62,
+    "triage_level": "MEDIUM",
+    "urgency_category": "Needs Monitoring — Schedule medical consultation soon",
+    "recommendations": [
+      "Seek medical attention within 2-4 hours.",
+      "Avoid strenuous activity until evaluated by a physician."
+    ],
+    "insights": [
+      "Multiple vital signs suggest elevated health risk."
+    ],
+    "_id": "9b43ccff-602a-45b5-8718-11fb0b134a28",
+    "timestamp": "2026-04-09T16:18:21.421Z"
+  },
+  {
+    "vitals": {
+      "age": 65,
+      "heart_rate": 45,
+      "systolic_blood_pressure": 85,
+      "body_temperature": 35,
+      "pain_level": 9,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 100,
+    "triage_level": "CRITICAL",
+    "urgency_category": "Critical Emergency — Immediate medical intervention required",
+    "recommendations": [
+      "ECG monitoring and cardiology consultation recommended.",
+      "Active warming measures and core temperature monitoring advised.",
+      "Immediate pain assessment and analgesic administration."
+    ],
+    "insights": [
+      "Heart rate below 50 bpm indicates possible bradycardia.",
+      "Body temperature below 35.5°C indicates possible hypothermia.",
+      "Patient reports extreme pain (9-10/10). Pain management is a priority."
+    ],
+    "_id": "1fc4f5d2-1385-4b03-9038-ac4df41223a7",
+    "timestamp": "2026-04-09T16:17:34.692Z"
+  },
+  {
+    "vitals": {
+      "age": 56,
+      "heart_rate": 64,
+      "systolic_blood_pressure": 46,
+      "body_temperature": 56,
+      "pain_level": 3,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 39,
+    "triage_level": "LOW",
+    "urgency_category": "Low Risk — Continue routine health monitoring",
+    "recommendations": [
+      "Monitor vitals closely over next 24-48 hours.",
+      "Consult with primary care physician if symptoms persist."
+    ],
+    "insights": [
+      "Some vital signs show mild elevation, requiring attention."
+    ],
+    "_id": "51f02940-1ea5-4c54-9a35-303c311f5ca0",
+    "timestamp": "2026-04-09T16:17:02.950Z"
+  },
+  {
+    "vitals": {
+      "age": 60,
+      "heart_rate": 46,
+      "systolic_blood_pressure": 60,
+      "body_temperature": 35,
+      "pain_level": 3,
+      "chronic_disease_count": 1
+    },
+    "risk_score": 76,
+    "triage_level": "HIGH",
+    "urgency_category": "Urgent Care Needed — Seek medical attention within 1-2 hours",
+    "recommendations": [
+      "ECG monitoring and cardiology consultation recommended.",
+      "Active warming measures and core temperature monitoring advised."
+    ],
+    "insights": [
+      "Heart rate below 50 bpm indicates possible bradycardia.",
+      "Body temperature below 35.5°C indicates possible hypothermia."
+    ],
+    "_id": "1b55b68f-23e3-4b8c-8cae-af0e4b28cfd0",
+    "timestamp": "2026-04-09T16:16:26.502Z"
+  },
+  {
+    "vitals": {
+      "age": 60,
+      "heart_rate": 65,
+      "systolic_blood_pressure": 30,
+      "body_temperature": 18,
+      "pain_level": 7,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 53,
+    "triage_level": "MEDIUM",
+    "urgency_category": "Needs Monitoring — Schedule medical consultation soon",
+    "recommendations": [
+      "Active warming measures and core temperature monitoring advised."
+    ],
+    "insights": [
+      "Body temperature below 35.5°C indicates possible hypothermia."
+    ],
+    "_id": "b89aa024-ed39-41a1-b27f-a72493508fe6",
+    "timestamp": "2026-04-09T16:15:38.861Z"
+  },
+  {
+    "vitals": {
+      "age": 56,
+      "heart_rate": 95,
+      "systolic_blood_pressure": 90,
+      "body_temperature": 46,
+      "pain_level": 4,
+      "chronic_disease_count": 1
+    },
+    "risk_score": 29,
+    "triage_level": "LOW",
+    "urgency_category": "Low Risk — Continue routine health monitoring",
+    "recommendations": [
+      "Continue routine health monitoring.",
+      "Schedule a follow-up appointment within 30 days."
+    ],
+    "insights": [
+      "Patient vitals are within normal parameters."
+    ],
+    "_id": "db063256-f7b6-490a-8191-6eb0a24dbe39",
+    "timestamp": "2026-04-09T16:14:22.504Z"
+  },
+  {
+    "vitals": {
+      "age": 56,
+      "heart_rate": 70,
+      "systolic_blood_pressure": 80,
+      "body_temperature": 34,
+      "pain_level": 7,
+      "chronic_disease_count": 2
+    },
+    "risk_score": 57,
+    "triage_level": "MEDIUM",
+    "urgency_category": "Needs Monitoring — Schedule medical consultation soon",
+    "recommendations": [
+      "Active warming measures and core temperature monitoring advised."
+    ],
+    "insights": [
+      "Body temperature below 35.5°C indicates possible hypothermia."
+    ],
+    "_id": "4315b3c6-c13b-4a72-80f9-8c7d1fbf9ebd",
+    "timestamp": "2026-04-09T16:13:31.227Z"
+  }
+]
