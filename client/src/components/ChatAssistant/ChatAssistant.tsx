@@ -65,7 +65,7 @@ export default function ChatAssistant({ vitals, triageResult, autoOpen = false }
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-  const recognitionRef = useRef<SpeechRecognition | null>(null);
+  const recognitionRef = useRef<any | null>(null);
 
   // Build context from parent state
   const context: ChatContext = buildChatContext(vitals, triageResult);
@@ -177,8 +177,8 @@ export default function ChatAssistant({ vitals, triageResult, autoOpen = false }
 
   const handleVoiceInput = useCallback(() => {
     const SpeechRecognitionAPI =
-      (window as unknown as { SpeechRecognition?: typeof SpeechRecognition; webkitSpeechRecognition?: typeof SpeechRecognition }).SpeechRecognition ||
-      (window as unknown as { webkitSpeechRecognition?: typeof SpeechRecognition }).webkitSpeechRecognition;
+      (window as any).SpeechRecognition ||
+      (window as any).webkitSpeechRecognition;
 
     if (!SpeechRecognitionAPI) return;
 
@@ -194,7 +194,7 @@ export default function ChatAssistant({ vitals, triageResult, autoOpen = false }
     recognition.continuous = false;
     recognition.interimResults = false;
 
-    recognition.onresult = (event) => {
+    recognition.onresult = (event: any) => {
       const transcript = event.results[0][0].transcript;
       setInputValue(transcript);
       setIsListening(false);
