@@ -1,6 +1,71 @@
 [
   {
     "vitals": {
+      "age": 26,
+      "heart_rate": 95,
+      "systolic_blood_pressure": 120,
+      "body_temperature": 95,
+      "pain_level": 3,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 25,
+    "triage_level": "LOW",
+    "urgency_category": "Low Risk — Continue routine health monitoring",
+    "recommendations": [
+      "Continue routine health monitoring.",
+      "Schedule a follow-up appointment within 30 days."
+    ],
+    "insights": [
+      "Patient vitals are within normal parameters."
+    ],
+    "_id": "6b62652f-cffd-44ff-a7db-4d062ec0b501",
+    "timestamp": "2026-04-10T06:53:39.189Z"
+  },
+  {
+    "vitals": {
+      "age": 26,
+      "heart_rate": 95,
+      "systolic_blood_pressure": 120,
+      "body_temperature": 95,
+      "pain_level": 3,
+      "chronic_disease_count": 0
+    },
+    "risk_score": 28,
+    "triage_level": "LOW",
+    "urgency_category": "Low Risk — Continue routine health monitoring",
+    "recommendations": [
+      "Continue routine health monitoring.",
+      "Schedule a follow-up appointment within 30 days."
+    ],
+    "insights": [
+      "Patient vitals are within normal parameters."
+    ],
+    "_id": "9bb4e71b-6bf2-4ed8-aea6-139a0089e417",
+    "timestamp": "2026-04-10T06:53:37.490Z"
+  },
+  {
+    "vitals": {
+      "age": 12,
+      "heart_rate": 56,
+      "systolic_blood_pressure": 45,
+      "body_temperature": 34,
+      "pain_level": 5,
+      "chronic_disease_count": 1
+    },
+    "risk_score": 54,
+    "triage_level": "MEDIUM",
+    "urgency_category": "Needs Monitoring — Schedule medical consultation soon",
+    "recommendations": [
+      "Active warming measures and core temperature monitoring advised."
+    ],
+    "insights": [
+      "Body temperature below 35.5°C indicates possible hypothermia."
+    ],
+    "_id": "a88911bf-65f7-4515-b04d-b126030837c0",
+    "timestamp": "2026-04-10T06:16:53.535Z"
+  },
+  {
+    "vitals": {
       "age": 18,
       "heart_rate": 230,
       "systolic_blood_pressure": 120,
